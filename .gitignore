@@ -39,3 +39,9 @@ yarn-error.*
 # generated native folders
 /ios
 /android
+
+# Claude configuration
+.claude/
+CLAUDE.md
+AGENTS.md
+penjelasan.md
